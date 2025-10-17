@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo de Productos - CMS Empresa Celebra</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #121212;        
+      --card-bg: #1E1E1E;         
+      --border-color: #2E2E2E;    
+      --accent-color: #E0E0E0;   
+      --muted-color: #A0A0A0;     
+      --hover-color: #2C2C2C;     
+      --button-bg: #F0F0F0;       
+      --button-text: #121212;     
+      --shadow-color: rgba(255, 255, 255, 0.05);
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--accent-color);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: var(--card-bg);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-color);
+      box-shadow: 0 4px 10px var(--shadow-color);
+    }
+
+    header h1 {
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--accent-color);
+      letter-spacing: 0.5px;
+    }
+
+    .search-bar {
+      background-color: #181818;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 10px 15px;
+      width: 300px;
+      color: var(--accent-color);
+      outline: none;
+    }
+
+    .container {
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .filters {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .filters button {
+      background-color: var(--button-bg);
+      color: var(--button-text);
+      border: none;
+      border-radius: 8px;
+      padding: 10px 20px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+
+    .filters button:hover {
+      background-color: var(--hover-color);
+      color: var(--accent-color);
+      border: 1px solid var(--accent-color);
+    }
+
+    .product-table {
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px var(--shadow-color);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 15px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    th {
+      background-color: #181818;
+      color: var(--muted-color);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    tr:hover {
+      background-color: var(--hover-color);
+    }
+
+    .status {
+      border-radius: 20px;
+      padding: 5px 12px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .status.activo {
+      background-color: #2ECC71;
+      color: white;
+    }
+
+    .status.inactivo {
+      background-color: #E74C3C;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted-color);
+      padding: 20px;
+      font-size: 13px;
+      border-top: 1px solid var(--border-color);
+      background-color: #181818;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Panel de Productos - CMS Empresa Celebra</h1>
+    <input type="text" class="search-bar" placeholder="Buscar producto...">
+  </header>
+
+  <div class="container">
+    <div class="filters">
+      <div>
+        <button>Agregar Producto</button>
+        <button>Editar</button>
+        <button>Eliminar</button>
+      </div>
+      <div>
+        <button>Filtrar</button>
+        <button>Actualizar Lista</button>
+      </div>
+    </div>
+
+    <div class="product-table">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Categoría</th>
+            <th>Precio</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>001</td>
+            <td>Apuesta Deportiva</td>
+            <td>Juegos</td>
+            <td>$10,000</td>
+            <td><span class="status activo">Activo</span></td>
+          </tr>
+          <tr>
+            <td>002</td>
+            <td>Lotería Virtual</td>
+            <td>Sorteos</td>
+            <td>$5,000</td>
+            <td><span class="status inactivo">Inactivo</span></td>
+          </tr>
+          <tr>
+            <td>003</td>
+            <td>Tarjeta de Regalo</td>
+            <td>Promoción</td>
+            <td>$20,000</td>
+            <td><span class="status activo">Activo</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Empresa Celebra - Módulo de Productos Rediseñado <br >by:Ruben Mina
+  </footer>
+</body>
+</html>
